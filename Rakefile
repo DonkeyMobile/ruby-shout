@@ -26,7 +26,7 @@ begin
     s.require_paths = ["lib"]
     s.rubyforge_project = 'ruby-shout'
     s.files       = FileList["[A-Z]*", "{ext}/*", "{lib}/**/*"]
-    
+
   end
 rescue LoadError
   puts "Jeweler not available. Install it with: gem install jeweler"

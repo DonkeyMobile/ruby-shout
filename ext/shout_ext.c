@@ -91,8 +91,8 @@ static void raise_shout_error(shout_t *conn) {
 /* For metadata-related errors, which don't relate to a shout_t, so we can't
  * use shout_get_errno or shout_get_error on them.
  */
-static void raise_nonspecific_shout_error(int errno) {
-        rb_raise(cShoutError, "%d", errno);
+static void raise_nonspecific_shout_error(int errnum) {
+        rb_raise(cShoutError, "%d", errnum);
 }
 
 /*
